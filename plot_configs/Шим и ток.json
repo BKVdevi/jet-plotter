@@ -1,0 +1,85 @@
+{
+  "plot_configs": [
+    {
+      "title": "График 2",
+      "fields": [
+        "PWM сигнал",
+        "Ток потребления (A)",
+        "Напряжение батареи (В)"
+      ],
+      "left_axis_fields": [
+        "PWM сигнал"
+      ],
+      "right_axis_fields": [
+        "Ток потребления (A)",
+        "Напряжение батареи (В)"
+      ],
+      "left_axis_label": "ШИМ",
+      "right_axis_label": "Ток/Напряжение",
+      "fields_config": {
+        "PWM сигнал": {
+          "color": "pink",
+          "linestyle": "--",
+          "linewidth": 2,
+          "marker": ""
+        },
+        "Напряжение батареи (В)": {
+          "color": "blue",
+          "linestyle": "-",
+          "linewidth": 2,
+          "marker": ""
+        },
+        "Обороты двигателя (RPM)": {
+          "color": "blue",
+          "linestyle": "-",
+          "linewidth": 2,
+          "marker": ""
+        },
+        "Привод помпы": {
+          "color": "blue",
+          "linestyle": "-",
+          "linewidth": 2,
+          "marker": ""
+        },
+        "Привод стартера": {
+          "color": "blue",
+          "linestyle": "-",
+          "linewidth": 2,
+          "marker": ""
+        },
+        "Свеча накала": {
+          "color": "blue",
+          "linestyle": "-",
+          "linewidth": 2,
+          "marker": ""
+        },
+        "Статус": {
+          "color": "blue",
+          "linestyle": "-",
+          "linewidth": 2,
+          "marker": ""
+        },
+        "Температура": {
+          "color": "blue",
+          "linestyle": "-",
+          "linewidth": 2,
+          "marker": ""
+        },
+        "Ток потребления (A)": {
+          "color": "orange",
+          "linestyle": "-",
+          "linewidth": 2,
+          "marker": ""
+        }
+      },
+      "conditions": [],
+      "legend_location": "center left"
+    }
+  ],
+  "figsize_w": 14,
+  "figsize_h": 5,
+  "title": "Телеметрия двигателя",
+  "grid": true,
+  "show_markers": true,
+  "marker_color": "red"
+}
